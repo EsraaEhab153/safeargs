@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">MaterialDesignLab1</string>
+    <string name="text">HelloHelloHelloHelloHelloHelloHelloHelloHelloHello</string>
+    <string name="slogan">Foodienator</string>
+    <string name="registerdesc">Order your favorite Meals Here!</string>
+    <string name="register">Register</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="username">Username</string>
+    <string name="welcome">Welcome Back</string>
+    <string name="desc">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Diam maecenas mi non sed ut odio. Non, justo, sed facilisi et. "</string>
+    <string name="usernam_email">Username, Email</string>
+    <string name="forgetPass">forget password</string>
+    <string name="workplace">Work Place</string>
+    <string name="homedesc">Choose your preferred meal</string>
+    <string name="meal1">Egg Paprica</string>
+    <string name="price">1500</string>
+    <string name="beefburger" />
+    <string name="beef">Beef Burger</string>
+    <string name="aboutHeadLine">About this product</string>
+    <string name="about">Crunchy beef burger with onion and lettuce</string>
+    <string name="time">Delivery Time</string>
+    <string name="timeValue">25 min</string>
+    <string name="buynow">Buy Now</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

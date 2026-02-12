@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding">120dp</dimen>
+    <dimen name="sloganSize">48sp</dimen>
+    <dimen name="task2register">60dp</dimen>
+    <dimen name="task2signup">60dp</dimen>
+    <dimen name="task2signuptop">50dp</dimen>
+    <dimen name="desc">20dp</dimen>
+    <dimen name="ts_34">34sp</dimen>
+</resources>
